@@ -5,8 +5,9 @@
 // Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
 
 generator client {
-  provider = "prisma-client"
-  output   = "./generated"
+  provider     = "prisma-client"
+  output       = "./generated"
+  moduleFormat = "cjs"
 }
 
 datasource db {
@@ -16,11 +17,47 @@ datasource db {
 model Theater {
   id String @id @default(nanoid())
 
-  name String
+  name    String
   address String
+
+  halls Hall[]
 
   createdAt DateTime @default(now()) @map("created_at")
   updatedAt DateTime @updatedAt @map("updated_at")
 
   @@map("theaters")
+}
+
+model Hall {
+  id String @id @default(nanoid())
+
+  name      String
+  theater   Theater @relation(fields: [theaterId], references: [id], onDelete: Cascade)
+  theaterId String
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+  seats     Seat[]
+
+  @@map("halls")
+}
+
+model Seat {
+  id String @id @default(nanoid())
+
+  row    Int
+  number Int
+  x      Int
+  y      Int
+  type   String
+  price Int
+
+  hall   Hall   @relation(fields: [hallId], references: [id], onDelete: Cascade)
+  hallId String @map("hall_id")
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@unique([hallId, row, number])
+  @@map("seats")
 }

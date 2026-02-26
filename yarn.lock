@@ -366,19 +366,28 @@
   integrity sha512-hBzuU5+JjB2cqNZyszkDHZgOSrUUT8V3dhgRl8Q9Gp6dAj/H5+KILGjbhDpc3Iy9qmqlm/akuOI2ut9VUtzJxQ==
 
 "@choncinema/common@^1.1.6":
-  version "1.1.6"
-  resolved "https://registry.yarnpkg.com/@choncinema/common/-/common-1.1.6.tgz#3a39c3ef8a25217ada02e1808ca515417aadcbac"
-  integrity sha512-Tme/4+zJTAt/LaiYn0iGwfkLXBXAkdhdVdqqYK68w/2QVYFlHH46McJDbegYlTH4cqE9GVIRR9j+eC/UXFZlmA==
+  version "1.1.7"
+  resolved "https://registry.yarnpkg.com/@choncinema/common/-/common-1.1.7.tgz#1e8a90359c0a13f535805efb39c41f1448ff7128"
+  integrity sha512-aTREZ0juLr7AL/2kmyUMuF+nwjJ4P5hvZE6vwglMG1yCt2doNuO29OtmzEIOPww/jb/AWi4GglVfhmQDsOxKvg==
   dependencies:
     "@choncinema/contracts" "^1.1.4"
     "@nestjs/common" "^11.1.13"
     "@nestjs/config" "^4.0.2"
     "@nestjs/microservices" "^11.1.13"
 
-"@choncinema/contracts@^1.1.4", "@choncinema/contracts@^1.2.8":
-  version "1.2.8"
-  resolved "https://registry.yarnpkg.com/@choncinema/contracts/-/contracts-1.2.8.tgz#273b1bff5f5e0fa49fe3608bd1deff0f5be4e2be"
-  integrity sha512-HCmW7iFPV61KTPqZcdHDkBffCvac5Ye/Dzsx8V2DF3tUcByDcY8Yd6+JRjWt7wDeLZN1Z5P796HFLG/eai0ovw==
+"@choncinema/contracts@^1.1.4":
+  version "1.2.10"
+  resolved "https://registry.yarnpkg.com/@choncinema/contracts/-/contracts-1.2.10.tgz#e0fcf961d36e6972096a75802e707c758ace0a11"
+  integrity sha512-CgOPxQdUpJeCz6WrMx8IuzZKaxHK44UbtTbB2S84oJopkVYAEiz5YZb2RNf4is6VIa7+OJs2H0lPPelgt9KS6g==
+  dependencies:
+    "@nestjs/microservices" "^11.1.12"
+    rxjs "^7.8.2"
+    ts-proto "^2.11.0"
+
+"@choncinema/contracts@^1.2.8":
+  version "1.2.17"
+  resolved "https://registry.yarnpkg.com/@choncinema/contracts/-/contracts-1.2.17.tgz#3cfaa537a98c1b5809a33564981c28e57021eadb"
+  integrity sha512-rxBGJEy0IVlPdhjj04d5sO0rJ7ZEwiI6Aei1Jw0TiZCgo6x9MMv3kS+xVJvVpw6IHJ6sIZgAnM9adD/TfZeU7Q==
   dependencies:
     "@nestjs/microservices" "^11.1.12"
     rxjs "^7.8.2"
@@ -1101,7 +1110,15 @@
     path-to-regexp "8.3.0"
     tslib "2.8.1"
 
-"@nestjs/microservices@^11.1.12", "@nestjs/microservices@^11.1.13":
+"@nestjs/microservices@^11.1.12":
+  version "11.1.14"
+  resolved "https://registry.yarnpkg.com/@nestjs/microservices/-/microservices-11.1.14.tgz#8fa2de758ec2c768da7d993d79f772b699a507ff"
+  integrity sha512-7x+QaX7351xJMYpjw4pqwoACXtSxuUQt4Prb7ZyqqsCawnBRrObPpZ/HIdpdKJPgo8vFfLJoAnkFJ+mQ6xz6Rw==
+  dependencies:
+    iterare "1.2.1"
+    tslib "2.8.1"
+
+"@nestjs/microservices@^11.1.13":
   version "11.1.13"
   resolved "https://registry.yarnpkg.com/@nestjs/microservices/-/microservices-11.1.13.tgz#cb90cf98afac15e9ff024603d47eae0310693191"
   integrity sha512-o7KNZlJJe+6Qo/GdUeofIgrUINzSVYkl3UZ5px+e+fHhftDfx+W41QuKu+EXPkOm02R6qApDFp3UeIyJrBdS9g==
